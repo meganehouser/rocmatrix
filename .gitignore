@@ -1,0 +1,5 @@
+# roc build で作られる実行ファイル（ソースと同じ名前）
+/main
+
+# macOS
+.DS_Store
